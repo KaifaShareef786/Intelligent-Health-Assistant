@@ -1,0 +1,6 @@
+{
+  "name": "HealthSphere AI",
+  "description": "AI Health Awareness Assistant — an integrated preventive health education platform and single-agent AI assistant powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
